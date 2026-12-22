@@ -19,6 +19,7 @@ def test_function_definition_valid() -> None:
     assert function.parameters["a"].type == "number"
     assert function.returns.type == "number"
 
+
 def test_function_definition_invalid() -> None:
     """A correct function definition is failed."""
     data = {

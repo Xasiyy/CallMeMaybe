@@ -14,6 +14,6 @@ class FunctionDefinition(BaseModel):
     returns: TypeParameters
 
 
-class CallingModel(BaseModel):
+class PromptModel(BaseModel):
     """ model pydantic du fichier d'appel de fonction """
     prompt: str
